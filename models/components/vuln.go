@@ -14,6 +14,15 @@ func (e VulnRiskSource) ToPointer() *VulnRiskSource {
 	return &e
 }
 
+// VulnRiskSourceValues returns every known VulnRiskSource value in schema order.
+func VulnRiskSourceValues() []VulnRiskSource {
+	return []VulnRiskSource{
+		VulnRiskSourceUnknown,
+		VulnRiskSourceCensys,
+		VulnRiskSourceCve,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *VulnRiskSource) IsExact() bool {
 	if e != nil {
@@ -37,6 +46,17 @@ const (
 
 func (e VulnSeverity) ToPointer() *VulnSeverity {
 	return &e
+}
+
+// VulnSeverityValues returns every known VulnSeverity value in schema order.
+func VulnSeverityValues() []VulnSeverity {
+	return []VulnSeverity{
+		VulnSeverityUnknown,
+		VulnSeverityLow,
+		VulnSeverityMedium,
+		VulnSeverityHigh,
+		VulnSeverityCritical,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.
@@ -65,6 +85,18 @@ func (e VulnSource) ToPointer() *VulnSource {
 	return &e
 }
 
+// VulnSourceValues returns every known VulnSource value in schema order.
+func VulnSourceValues() []VulnSource {
+	return []VulnSource{
+		VulnSourceUnknown,
+		VulnSourceCensys,
+		VulnSourceRecog,
+		VulnSourceWappalyzer,
+		VulnSourceThirdParty,
+		VulnSourceHTMLMetaExtractor,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *VulnSource) IsExact() bool {
 	if e != nil {
@@ -87,6 +119,7 @@ type Vuln struct {
 	RiskSource *VulnRiskSource `json:"risk_source,omitempty"`
 	Severity   *VulnSeverity   `json:"severity,omitempty"`
 	Source     *VulnSource     `json:"source,omitempty"`
+	Type       []string        `json:"type,omitempty"`
 	Year       *int            `json:"year,omitempty"`
 }
 
@@ -158,6 +191,13 @@ func (v *Vuln) GetSource() *VulnSource {
 		return nil
 	}
 	return v.Source
+}
+
+func (v *Vuln) GetType() []string {
+	if v == nil {
+		return nil
+	}
+	return v.Type
 }
 
 func (v *Vuln) GetYear() *int {

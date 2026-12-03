@@ -15,6 +15,15 @@ func (e StatusEnum) ToPointer() *StatusEnum {
 	return &e
 }
 
+// StatusEnumValues returns every known StatusEnum value in schema order.
+func StatusEnumValues() []StatusEnum {
+	return []StatusEnum{
+		StatusEnumActive,
+		StatusEnumPaused,
+		StatusEnumDeleting,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *StatusEnum) IsExact() bool {
 	if e != nil {

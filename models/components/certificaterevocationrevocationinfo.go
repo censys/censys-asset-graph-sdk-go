@@ -23,6 +23,23 @@ func (e CertificateRevocationRevocationInfoReason) ToPointer() *CertificateRevoc
 	return &e
 }
 
+// CertificateRevocationRevocationInfoReasonValues returns every known CertificateRevocationRevocationInfoReason value in schema order.
+func CertificateRevocationRevocationInfoReasonValues() []CertificateRevocationRevocationInfoReason {
+	return []CertificateRevocationRevocationInfoReason{
+		CertificateRevocationRevocationInfoReasonUnknown,
+		CertificateRevocationRevocationInfoReasonUnspecified,
+		CertificateRevocationRevocationInfoReasonKeyCompromise,
+		CertificateRevocationRevocationInfoReasonCaCompromise,
+		CertificateRevocationRevocationInfoReasonAffiliationChanged,
+		CertificateRevocationRevocationInfoReasonSuperseded,
+		CertificateRevocationRevocationInfoReasonCessationOfOperation,
+		CertificateRevocationRevocationInfoReasonCertificateHold,
+		CertificateRevocationRevocationInfoReasonRemoveFromCrl,
+		CertificateRevocationRevocationInfoReasonPrivilegeWithdrawn,
+		CertificateRevocationRevocationInfoReasonAaCompromise,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *CertificateRevocationRevocationInfoReason) IsExact() bool {
 	if e != nil {

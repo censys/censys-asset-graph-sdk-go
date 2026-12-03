@@ -16,6 +16,17 @@ func (e HTTPRedirectChainLinkTransportProtocol) ToPointer() *HTTPRedirectChainLi
 	return &e
 }
 
+// HTTPRedirectChainLinkTransportProtocolValues returns every known HTTPRedirectChainLinkTransportProtocol value in schema order.
+func HTTPRedirectChainLinkTransportProtocolValues() []HTTPRedirectChainLinkTransportProtocol {
+	return []HTTPRedirectChainLinkTransportProtocol{
+		HTTPRedirectChainLinkTransportProtocolUnknown,
+		HTTPRedirectChainLinkTransportProtocolTCP,
+		HTTPRedirectChainLinkTransportProtocolUDP,
+		HTTPRedirectChainLinkTransportProtocolIcmp,
+		HTTPRedirectChainLinkTransportProtocolQuic,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *HTTPRedirectChainLinkTransportProtocol) IsExact() bool {
 	if e != nil {
@@ -29,6 +40,7 @@ func (e *HTTPRedirectChainLinkTransportProtocol) IsExact() bool {
 
 type HTTPRedirectChainLink struct {
 	Hostname          *string                                 `json:"hostname,omitempty"`
+	HTTPStatus        *HTTPRedirectChainLinkHTTPStatus        `json:"http_status,omitempty"`
 	Path              *string                                 `json:"path,omitempty"`
 	Port              *int                                    `json:"port,omitempty"`
 	Reason            *string                                 `json:"reason,omitempty"`
@@ -41,6 +53,13 @@ func (h *HTTPRedirectChainLink) GetHostname() *string {
 		return nil
 	}
 	return h.Hostname
+}
+
+func (h *HTTPRedirectChainLink) GetHTTPStatus() *HTTPRedirectChainLinkHTTPStatus {
+	if h == nil {
+		return nil
+	}
+	return h.HTTPStatus
 }
 
 func (h *HTTPRedirectChainLink) GetPath() *string {

@@ -15,6 +15,15 @@ func (e CVSSComponentsAttackComplexity) ToPointer() *CVSSComponentsAttackComplex
 	return &e
 }
 
+// CVSSComponentsAttackComplexityValues returns every known CVSSComponentsAttackComplexity value in schema order.
+func CVSSComponentsAttackComplexityValues() []CVSSComponentsAttackComplexity {
+	return []CVSSComponentsAttackComplexity{
+		CVSSComponentsAttackComplexityUnknown,
+		CVSSComponentsAttackComplexityLow,
+		CVSSComponentsAttackComplexityHigh,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *CVSSComponentsAttackComplexity) IsExact() bool {
 	if e != nil {
@@ -39,6 +48,17 @@ const (
 
 func (e CVSSComponentsAttackVector) ToPointer() *CVSSComponentsAttackVector {
 	return &e
+}
+
+// CVSSComponentsAttackVectorValues returns every known CVSSComponentsAttackVector value in schema order.
+func CVSSComponentsAttackVectorValues() []CVSSComponentsAttackVector {
+	return []CVSSComponentsAttackVector{
+		CVSSComponentsAttackVectorUnknown,
+		CVSSComponentsAttackVectorNetwork,
+		CVSSComponentsAttackVectorAdjacent,
+		CVSSComponentsAttackVectorLocal,
+		CVSSComponentsAttackVectorPhysical,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.
@@ -66,6 +86,16 @@ func (e CVSSComponentsAvailability) ToPointer() *CVSSComponentsAvailability {
 	return &e
 }
 
+// CVSSComponentsAvailabilityValues returns every known CVSSComponentsAvailability value in schema order.
+func CVSSComponentsAvailabilityValues() []CVSSComponentsAvailability {
+	return []CVSSComponentsAvailability{
+		CVSSComponentsAvailabilityUnknown,
+		CVSSComponentsAvailabilityNone,
+		CVSSComponentsAvailabilityLow,
+		CVSSComponentsAvailabilityHigh,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *CVSSComponentsAvailability) IsExact() bool {
 	if e != nil {
@@ -89,6 +119,16 @@ const (
 
 func (e CVSSComponentsConfidentiality) ToPointer() *CVSSComponentsConfidentiality {
 	return &e
+}
+
+// CVSSComponentsConfidentialityValues returns every known CVSSComponentsConfidentiality value in schema order.
+func CVSSComponentsConfidentialityValues() []CVSSComponentsConfidentiality {
+	return []CVSSComponentsConfidentiality{
+		CVSSComponentsConfidentialityUnknown,
+		CVSSComponentsConfidentialityNone,
+		CVSSComponentsConfidentialityLow,
+		CVSSComponentsConfidentialityHigh,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.
@@ -116,6 +156,16 @@ func (e CVSSComponentsIntegrity) ToPointer() *CVSSComponentsIntegrity {
 	return &e
 }
 
+// CVSSComponentsIntegrityValues returns every known CVSSComponentsIntegrity value in schema order.
+func CVSSComponentsIntegrityValues() []CVSSComponentsIntegrity {
+	return []CVSSComponentsIntegrity{
+		CVSSComponentsIntegrityUnknown,
+		CVSSComponentsIntegrityNone,
+		CVSSComponentsIntegrityLow,
+		CVSSComponentsIntegrityHigh,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *CVSSComponentsIntegrity) IsExact() bool {
 	if e != nil {
@@ -139,6 +189,16 @@ const (
 
 func (e CVSSComponentsPrivilegesRequired) ToPointer() *CVSSComponentsPrivilegesRequired {
 	return &e
+}
+
+// CVSSComponentsPrivilegesRequiredValues returns every known CVSSComponentsPrivilegesRequired value in schema order.
+func CVSSComponentsPrivilegesRequiredValues() []CVSSComponentsPrivilegesRequired {
+	return []CVSSComponentsPrivilegesRequired{
+		CVSSComponentsPrivilegesRequiredUnknown,
+		CVSSComponentsPrivilegesRequiredNone,
+		CVSSComponentsPrivilegesRequiredLow,
+		CVSSComponentsPrivilegesRequiredHigh,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.
@@ -165,6 +225,15 @@ func (e Scope) ToPointer() *Scope {
 	return &e
 }
 
+// ScopeValues returns every known Scope value in schema order.
+func ScopeValues() []Scope {
+	return []Scope{
+		ScopeUnknown,
+		ScopeUnchanged,
+		ScopeChanged,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *Scope) IsExact() bool {
 	if e != nil {
@@ -187,6 +256,15 @@ const (
 
 func (e CVSSComponentsUserInteraction) ToPointer() *CVSSComponentsUserInteraction {
 	return &e
+}
+
+// CVSSComponentsUserInteractionValues returns every known CVSSComponentsUserInteraction value in schema order.
+func CVSSComponentsUserInteractionValues() []CVSSComponentsUserInteraction {
+	return []CVSSComponentsUserInteraction{
+		CVSSComponentsUserInteractionUnknown,
+		CVSSComponentsUserInteractionNone,
+		CVSSComponentsUserInteractionRequired,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.
