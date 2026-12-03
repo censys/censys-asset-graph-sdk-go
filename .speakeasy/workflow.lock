@@ -1,12 +1,12 @@
-speakeasyVersion: 1.803.1
+speakeasyVersion: 1.813.4
 sources:
     asset-graph-source:
         sourceNamespace: asset-graph-source
-        sourceRevisionDigest: sha256:cebd72108f5097e60ff2928244c69a958708f433a09b0abc812782f92079303a
-        sourceBlobDigest: sha256:235954498fdcc162f1e754a5e4898efdf6eb2988d922717572a7afed0fdb0b9d
+        sourceRevisionDigest: sha256:a15471dc074c71512bf19c963d35816e435b9898d5900fba770b2be933489673
+        sourceBlobDigest: sha256:7e05d4f82bb7a29f055a34e875a308afbd64ebe02cce0231360b451734c6c751
         tags:
             - latest
-            - 1.0.17
+            - 1.0.18
     petstore-oas:
         sourceNamespace: petstore-oas
         sourceRevisionDigest: sha256:79b05b3c903377383b1ffff975c77201c984df00c5ebe24c3c0f20580776f8e1
@@ -18,10 +18,10 @@ targets:
     censys-asset-graph-sdk-go:
         source: asset-graph-source
         sourceNamespace: asset-graph-source
-        sourceRevisionDigest: sha256:cebd72108f5097e60ff2928244c69a958708f433a09b0abc812782f92079303a
-        sourceBlobDigest: sha256:235954498fdcc162f1e754a5e4898efdf6eb2988d922717572a7afed0fdb0b9d
+        sourceRevisionDigest: sha256:a15471dc074c71512bf19c963d35816e435b9898d5900fba770b2be933489673
+        sourceBlobDigest: sha256:7e05d4f82bb7a29f055a34e875a308afbd64ebe02cce0231360b451734c6c751
         codeSamplesNamespace: asset-graph-source-go-code-samples
-        codeSamplesRevisionDigest: sha256:34bd9a3a85f66d1c972a6bbddff53fe90e84092e4b0a6589e7debe1e15fef83f
+        codeSamplesRevisionDigest: sha256:028dbbbfa017d693277acff68217769cbb478c5afb9d1403f8e2770006099e95
     petstore:
         source: petstore-oas
         sourceNamespace: petstore-oas

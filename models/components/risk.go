@@ -14,6 +14,15 @@ func (e RiskRiskSource) ToPointer() *RiskRiskSource {
 	return &e
 }
 
+// RiskRiskSourceValues returns every known RiskRiskSource value in schema order.
+func RiskRiskSourceValues() []RiskRiskSource {
+	return []RiskRiskSource{
+		RiskRiskSourceUnknown,
+		RiskRiskSourceCensys,
+		RiskRiskSourceCve,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *RiskRiskSource) IsExact() bool {
 	if e != nil {
@@ -37,6 +46,17 @@ const (
 
 func (e RiskSeverity) ToPointer() *RiskSeverity {
 	return &e
+}
+
+// RiskSeverityValues returns every known RiskSeverity value in schema order.
+func RiskSeverityValues() []RiskSeverity {
+	return []RiskSeverity{
+		RiskSeverityUnknown,
+		RiskSeverityLow,
+		RiskSeverityMedium,
+		RiskSeverityHigh,
+		RiskSeverityCritical,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.
@@ -65,6 +85,18 @@ func (e RiskSource) ToPointer() *RiskSource {
 	return &e
 }
 
+// RiskSourceValues returns every known RiskSource value in schema order.
+func RiskSourceValues() []RiskSource {
+	return []RiskSource{
+		RiskSourceUnknown,
+		RiskSourceCensys,
+		RiskSourceRecog,
+		RiskSourceWappalyzer,
+		RiskSourceThirdParty,
+		RiskSourceHTMLMetaExtractor,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *RiskSource) IsExact() bool {
 	if e != nil {
@@ -86,6 +118,7 @@ type Risk struct {
 	RiskSource *RiskRiskSource `json:"risk_source,omitempty"`
 	Severity   *RiskSeverity   `json:"severity,omitempty"`
 	Source     *RiskSource     `json:"source,omitempty"`
+	Type       []string        `json:"type,omitempty"`
 	Year       *int            `json:"year,omitempty"`
 }
 
@@ -150,6 +183,13 @@ func (r *Risk) GetSource() *RiskSource {
 		return nil
 	}
 	return r.Source
+}
+
+func (r *Risk) GetType() []string {
+	if r == nil {
+		return nil
+	}
+	return r.Type
 }
 
 func (r *Risk) GetYear() *int {

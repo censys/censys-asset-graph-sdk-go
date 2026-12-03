@@ -17,6 +17,18 @@ func (e AttributeSource) ToPointer() *AttributeSource {
 	return &e
 }
 
+// AttributeSourceValues returns every known AttributeSource value in schema order.
+func AttributeSourceValues() []AttributeSource {
+	return []AttributeSource{
+		AttributeSourceUnknown,
+		AttributeSourceCensys,
+		AttributeSourceRecog,
+		AttributeSourceWappalyzer,
+		AttributeSourceThirdParty,
+		AttributeSourceHTMLMetaExtractor,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *AttributeSource) IsExact() bool {
 	if e != nil {

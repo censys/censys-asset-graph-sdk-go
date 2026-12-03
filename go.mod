@@ -1,3 +1,3 @@
 module github.com/censys/censys-asset-graph-sdk-go
 
-go 1.26.8
+go 1.26.10

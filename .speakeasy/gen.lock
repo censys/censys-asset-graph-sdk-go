@@ -1,12 +1,12 @@
 lockVersion: 2.0.0
 id: 65b8b64d-c37c-438a-8018-9afec4763321
 management:
-  docChecksum: badda55aafbd509d29826177a342ab5a
-  docVersion: 1.0.17
-  speakeasyVersion: 1.803.1
-  generationVersion: 2.950.2
-  releaseVersion: 0.4.0
-  configChecksum: 99455b33bee557f98140a3d6281d0064
+  docChecksum: 2dd3ee1ad32cd73eee8682327288150c
+  docVersion: 1.0.18
+  speakeasyVersion: 1.813.4
+  generationVersion: 2.969.7
+  releaseVersion: 0.4.1
+  configChecksum: 13e881a3827865d025524e2f134fae85
   repoURL: https://github.com/censys/censys-asset-graph-sdk-go.git
   installationURL: https://github.com/censys/censys-asset-graph-sdk-go
 persistentEdits:
@@ -17,8 +17,8 @@ features:
   go:
     acceptHeaders: 2.81.2
     additionalDependencies: 0.1.0
-    constsAndDefaults: 0.1.14
-    core: 3.16.2
+    constsAndDefaults: 0.1.16
+    core: 3.16.7
     defaultEnabledRetries: 0.2.0
     envVarSecurityUsage: 0.3.2
     flattening: 2.81.2
@@ -31,7 +31,7 @@ features:
     inputOutputModels: 2.83.0
     intellisenseMarkdownSupport: 0.1.0
     nullables: 0.2.2
-    responseFormat: 0.1.2
+    responseFormat: 0.1.3
     retries: 2.84.6
     sdkHooks: 0.3.1
 trackedFiles:
@@ -68,6 +68,10 @@ trackedFiles:
   docs/models/components/anyconnect.md:
     id: c379a3260d9c
     pristine_git_object: a28678621f03049e6244ed06c38e182ee80ddfcd
+  docs/models/components/argocd.md: {}
+  docs/models/components/argocdanonymousexposure.md: {}
+  docs/models/components/argocdsettings.md: {}
+  docs/models/components/argocdsettingsoidcconfig.md: {}
   docs/models/components/assetgraph.md:
     id: 11d76b6ee574
     pristine_git_object: 1c26f022cd7a0dc1f3d026466f292996c19d40b9
@@ -107,6 +111,7 @@ trackedFiles:
   docs/models/components/basicconstraints.md:
     id: 0218cc2f8260
     pristine_git_object: 73321094586815bc6cdaa7f47227f7a4474e2aac
+  docs/models/components/bluemaxnuttcp.md: {}
   docs/models/components/cabforganizationid.md:
     id: def3defa226c
     pristine_git_object: a9db7df1036a44997450a3ae31c289bbdcbfef25
@@ -170,9 +175,17 @@ trackedFiles:
   docs/models/components/ciscoipslameasureresponse.md:
     id: f24efcd10b94
     pristine_git_object: 1336859ca3c1e48f258cb4c3c8f95ce08227d920
+  docs/models/components/ciscosdwanvdaemon.md: {}
+  docs/models/components/clamav.md: {}
+  docs/models/components/clickhousehttp.md: {}
+  docs/models/components/clickhousehttperror.md: {}
+  docs/models/components/clickhousenative.md: {}
+  docs/models/components/clickhousenativeerror.md: {}
   docs/models/components/cmore.md:
     id: 4cdce0eb4794
     pristine_git_object: c0169590b2f765583586528fc63422a1aa7168e1
+  docs/models/components/cnordsecuritycenter.md: {}
+  docs/models/components/cnordsecuritycenterevent.md: {}
   docs/models/components/coap.md:
     id: 647197ee1d59
     pristine_git_object: 8b686dd2a1b9a5ca806e081ab36987b3427b0d94
@@ -188,6 +201,7 @@ trackedFiles:
   docs/models/components/cobaltstrikepostex.md:
     id: af5140875aa6
     pristine_git_object: 8d53bd51bd483a0ac62f3f9b117afc82978f3ad2
+  docs/models/components/comeliticona.md: {}
   docs/models/components/connection.md:
     id: d23163567720
     pristine_git_object: b9c0d9c894a75129969c4964a4479c38b2fdb31b
@@ -197,6 +211,7 @@ trackedFiles:
   docs/models/components/coordinates.md:
     id: 29a57b18a822
     pristine_git_object: f8deee77d0657032300a630825d8c2cf4f32ce01
+  docs/models/components/cortexxdrp2p.md: {}
   docs/models/components/cpe.md:
     id: b8b9031bce32
     pristine_git_object: 10c06206d2518620d12ac84c60440b38280e6633
@@ -311,6 +326,7 @@ trackedFiles:
   docs/models/components/dcerpcendpoint.md:
     id: 5941ed6c60e7
     pristine_git_object: df8c55403cc5d23b01dd919c78fc4b8af69b8285
+  docs/models/components/denonheos.md: {}
   docs/models/components/desktopinfo.md:
     id: 76e873b29a83
     pristine_git_object: 397fc0c1cb2dc74665c37202b38525851f5032e3
@@ -332,12 +348,17 @@ trackedFiles:
   docs/models/components/dhcpdiscoverresponseparams.md:
     id: 374ea646fb20
     pristine_git_object: 9261724c66b45dad1df2bbc9d66d38480c2cbe9c
+  docs/models/components/dicom.md: {}
+  docs/models/components/dicomaabort.md: {}
+  docs/models/components/dicomassociateac.md: {}
+  docs/models/components/dicomassociaterj.md: {}
   docs/models/components/discoverypath.md:
     id: 6118569f2768
     pristine_git_object: 1d5cd8211fe4d2c61a7bc585dea7aed17191092e
   docs/models/components/distinguishedname.md:
     id: eb73602365f2
     pristine_git_object: 2b4daf4975d4b25aad5d3db4c0b0650d828ac559
+  docs/models/components/dlt.md: {}
   docs/models/components/dnp3.md:
     id: dff9a79cb709
     pristine_git_object: 3db0ce79afaaff737a7f0d25628110f85f244bd9
@@ -356,6 +377,7 @@ trackedFiles:
   docs/models/components/domainresponse.md:
     id: c4f55f5e4903
     pristine_git_object: deb6b556207385ccec9f9530d65780cd42a5d7fe
+  docs/models/components/dotnetnegotiatestream.md: {}
   docs/models/components/dsacryptographickey.md:
     id: 391bfe3fb327
     pristine_git_object: c930cf3aca76ade6dc934161c5f6ad2c33cdce5a
@@ -365,6 +387,7 @@ trackedFiles:
   docs/models/components/dtls.md:
     id: 51c0ec20e546
     pristine_git_object: 34758b4d05b17c1767f2a20e38ed104bf717c080
+  docs/models/components/dubbo.md: {}
   docs/models/components/dvrip.md:
     id: ed731fe584e7
     pristine_git_object: bedecddde8bfda4a0dcc329c1ab25df36549f328
@@ -455,6 +478,7 @@ trackedFiles:
   docs/models/components/elasticsearchsysteminfover.md:
     id: 04d9b20196f7
     pristine_git_object: 12da3e01aae796cf575b442b37489297424ab5ee
+  docs/models/components/elasticsearchtransport.md: {}
   docs/models/components/elffile.md:
     id: d84a3c08e2d1
     pristine_git_object: 0ca6f86338344ae36348c97cc83247957f04426b
@@ -527,6 +551,7 @@ trackedFiles:
   docs/models/components/extractedendpointdatacopyright.md:
     id: db08d1b8831c
     pristine_git_object: 2d3b39d12400ace1243c9c07464a3bed7f78d03a
+  docs/models/components/fins.md: {}
   docs/models/components/flashsocketpolicy.md:
     id: b94b4aa5dc32
     pristine_git_object: 0ce0e7cbfd82320759d7daedb311ccd1c0f291e3
@@ -539,6 +564,7 @@ trackedFiles:
   docs/models/components/fortigate.md:
     id: 3fe16d22ef18
     pristine_git_object: 80cf719c5f88b12e849d8ff7b3c8f8de4b23bb74
+  docs/models/components/fourdserver.md: {}
   docs/models/components/fox.md:
     id: d2d138145eab
     pristine_git_object: 06b813ccf8e3387274f1bb986bc0bf0fee881af4
@@ -560,6 +586,18 @@ trackedFiles:
   docs/models/components/generalsubtreeip.md:
     id: 260b0b9aeab8
     pristine_git_object: e50da7d0e41495e225405f33a84b6b6c4f56c13e
+  docs/models/components/geovisionaudio.md: {}
+  docs/models/components/giop.md: {}
+  docs/models/components/giopiiopprofile.md: {}
+  docs/models/components/giopior.md: {}
+  docs/models/components/gioptaggedcomponent.md: {}
+  docs/models/components/gluster.md: {}
+  docs/models/components/glusterbrick.md: {}
+  docs/models/components/glusteroption.md: {}
+  docs/models/components/glusterpeer.md: {}
+  docs/models/components/glustervolume.md: {}
+  docs/models/components/gopher.md: {}
+  docs/models/components/gopheritem.md: {}
   docs/models/components/graphexecution.md:
     id: 7c0b14026f0b
     pristine_git_object: 7f36a5aa301781e30f3e0eff08fdc80170f0169b
@@ -572,6 +610,7 @@ trackedFiles:
   docs/models/components/greynoisetag.md:
     id: d2eed1086eb0
     pristine_git_object: e41ddaef12ea0b392eb0f30b770a6d2bbc7b26c8
+  docs/models/components/grilconsole.md: {}
   docs/models/components/hajime.md:
     id: d341d9ee1d70
     pristine_git_object: 7f1bc8bd58c202ba09a59ae16ed646cba03f04a0
@@ -587,6 +626,7 @@ trackedFiles:
   docs/models/components/hikvisionplatformlibrary.md:
     id: 67b95fd9dff5
     pristine_git_object: c005b73a479bd5345c6bf0a5a6601c9d9bd1a1e0
+  docs/models/components/hoosathtndgrpc.md: {}
   docs/models/components/host.md:
     id: f36f9e39f813
     pristine_git_object: 4a50dd47e113a6614d76a64d8389f853c91bc2c5
@@ -602,6 +642,7 @@ trackedFiles:
   docs/models/components/http.md:
     id: 71fc6594256e
     pristine_git_object: 4486c6626631e72c4dbe4001080645a6e7f5967b
+  docs/models/components/httpcopyright.md: {}
   docs/models/components/httpfavicon.md:
     id: e50d356ccfa1
     pristine_git_object: 0bfe57adaae0687a786586101a5d5d363a8bb9ca
@@ -611,6 +652,7 @@ trackedFiles:
   docs/models/components/httpredirectchainlink.md:
     id: 1abb55c112bb
     pristine_git_object: 4e359d50e4fde1fd35f073f3b7bc73456c28b3ea
+  docs/models/components/httpredirectchainlinkhttpstatus.md: {}
   docs/models/components/httpredirectchainlinktransportprotocol.md:
     id: d508e09bd303
     pristine_git_object: baf074ac161b8ad122b01c7175b9f44f4c0fe765
@@ -626,6 +668,9 @@ trackedFiles:
   docs/models/components/icapoptionsresponse.md:
     id: 0f9824171a27
     pristine_git_object: b1c61e93c6dd5a5ae03e1a7cf3e6fdc4d119fc8e
+  docs/models/components/iec608705104.md: {}
+  docs/models/components/iec608705104apci.md: {}
+  docs/models/components/iec608705104asdu.md: {}
   docs/models/components/ike.md:
     id: 18c802654f36
     pristine_git_object: 514b9ba1757c93bffac038f7971016abd7131045
@@ -641,9 +686,11 @@ trackedFiles:
   docs/models/components/imap.md:
     id: 9981f438a631
     pristine_git_object: 8797697d4b3842ce7a57e3cf055937b4cd4f597c
+  docs/models/components/influxdb.md: {}
   docs/models/components/iota.md:
     id: 807eaa10d464
     pristine_git_object: 42816bc0c475c91971363e57625dc6530e7d2fcf
+  docs/models/components/iperf3.md: {}
   docs/models/components/ipmi.md:
     id: 51333e60aa7c
     pristine_git_object: 3aa3abf827d2da2cd695a902551fc59e19115814
@@ -695,6 +742,8 @@ trackedFiles:
   docs/models/components/ippattribute.md:
     id: 6a3d53c17582
     pristine_git_object: e62b39dec4cf6f070d7d0dde3caa37b7c351311c
+  docs/models/components/iscdhcpomapi.md: {}
+  docs/models/components/iscdhcpomapireplyheader.md: {}
   docs/models/components/iscsi.md:
     id: 83b20f23a7ce
     pristine_git_object: f8ac9b53b6571c61fd7fb3334a2890e6d69aec4c
@@ -710,6 +759,8 @@ trackedFiles:
   docs/models/components/jarmscantransportprotocol.md:
     id: 75d22459e127
     pristine_git_object: b4c2da73a7e39f09d3ada579a906c5b99294b12d
+  docs/models/components/javarmi.md: {}
+  docs/models/components/javarmiunicastref.md: {}
   docs/models/components/jenkins.md:
     id: 3ab17ae64762
     pristine_git_object: 260124446658e329caf01ec6827fe1648410f668
@@ -722,6 +773,8 @@ trackedFiles:
   docs/models/components/jenkinslabel.md:
     id: 592c8ced9222
     pristine_git_object: b7f2bf92940af731c6054f176d7cb3252940bb32
+  docs/models/components/jupyter.md: {}
+  docs/models/components/kcodesnetusb.md: {}
   docs/models/components/kev.md:
     id: c53b2860a208
     pristine_git_object: 1447a5bffaafc103065bf7a36f9f49697132fbe7
@@ -731,9 +784,13 @@ trackedFiles:
   docs/models/components/keyalgorithm.md:
     id: e369c15a5610
     pristine_git_object: c06c14f421d0379651180dce6ed249240a530abf
+  docs/models/components/keycloak.md: {}
   docs/models/components/keyusage.md:
     id: 51e31d4d2eef
     pristine_git_object: fbc7244e885a42a298993b80fb9fad63071e9769
+  docs/models/components/knxip.md: {}
+  docs/models/components/knxipdeviceinfo.md: {}
+  docs/models/components/knxipservicefamily.md: {}
   docs/models/components/krpc.md:
     id: 789ba7dc7923
     pristine_git_object: bd373d4e5742e155a24f411b9f98f8390671819e
@@ -791,6 +848,7 @@ trackedFiles:
   docs/models/components/ldapattribute.md:
     id: b37bd710100d
     pristine_git_object: 602df08fe05343d1b87c6d08e3eea3211bc74a07
+  docs/models/components/libp2p.md: {}
   docs/models/components/listassetgraphsoutputbody.md:
     id: 4a560e3af2b6
     pristine_git_object: 95b28a5ae4f13727a0fd198bd33aaa34d4eb2a4e
@@ -816,6 +874,9 @@ trackedFiles:
   docs/models/components/lpdmessage.md:
     id: c146e296a3ca
     pristine_git_object: 5d17016f7c98127f7ef7b27d776faac79b92e7f5
+  docs/models/components/managesieve.md: {}
+  docs/models/components/manticoresphinxapi.md: {}
+  docs/models/components/manticoresphinxapistatusentry.md: {}
   docs/models/components/mavlink.md:
     id: 176200f2f6fb
     pristine_git_object: 987e6a620458d81b8c78c04ccc9cc8e9ca77bb5b
@@ -904,6 +965,9 @@ trackedFiles:
   docs/models/components/mongodbismaster.md:
     id: aa30bc2d0ec5
     pristine_git_object: 38b4100d372a900aa0f4791796041f4c7c2d2644
+  docs/models/components/mplsldp.md: {}
+  docs/models/components/mplsldpheader.md: {}
+  docs/models/components/mplsldpnotification.md: {}
   docs/models/components/mqtt.md:
     id: 452cf5d08047
     pristine_git_object: 6b3265ff6f8744f0ac96b168dad8ffdf83467f38
@@ -937,6 +1001,7 @@ trackedFiles:
   docs/models/components/mysql.md:
     id: d589cb77f09b
     pristine_git_object: d628dbc5e637260699065f43b83780c47d3b6e6b
+  docs/models/components/mysqlx.md: {}
   docs/models/components/nameconstraints.md:
     id: ef13de048c51
     pristine_git_object: 1d379c582ba61bb9f8f200d2dec6ff8011a8247b
@@ -946,6 +1011,7 @@ trackedFiles:
   docs/models/components/nbd.md:
     id: e6cd2c20acad
     pristine_git_object: 6c51a5e232ca5a68bcfe4deeadcadf367c7ca89d
+  docs/models/components/netflixnrdp.md: {}
   docs/models/components/network.md:
     id: 12e94c179a46
     pristine_git_object: f15dc3972cefaae673111fed7e333d945b225db0
@@ -967,6 +1033,7 @@ trackedFiles:
   docs/models/components/nfsmountd.md:
     id: faf719742b43
     pristine_git_object: aed14646b9b2175bd0c756ec5d166a5e9d6a0c4c
+  docs/models/components/nginxproxymanager.md: {}
   docs/models/components/nmea.md:
     id: 07e40ee5fc49
     pristine_git_object: 202ef494640c781bd1df2c176640794fb078e1d3
@@ -985,6 +1052,7 @@ trackedFiles:
   docs/models/components/noticereference.md:
     id: a889a477e47d
     pristine_git_object: 0ea184b0474e1dc0abadc0e9974dc2f9c968b0c6
+  docs/models/components/nrpe.md: {}
   docs/models/components/ntlminfo.md:
     id: 29432c2cccc0
     pristine_git_object: ca1437543a952c5837476de267ed979dfc77d88b
@@ -1039,24 +1107,29 @@ trackedFiles:
   docs/models/components/opendirectoryfile.md:
     id: ce3f5432a377
     pristine_git_object: 7ac15349f7cec11f1fdb1a1abaa0905d67537119
+  docs/models/components/openflow.md: {}
+  docs/models/components/openflowhelloelement.md: {}
   docs/models/components/openvpn.md:
     id: 1a2186279738
     pristine_git_object: a669b57188a7f8997a65f578e62b974a0b9befdf
   docs/models/components/openvpnmgmt.md:
     id: ec7d40eea9ff
     pristine_git_object: 0f0b23dc968546584b7f77f7fb400c7e49613903
+  docs/models/components/opwfsc3000.md: {}
   docs/models/components/oracle.md:
     id: 2cbc88e911fd
     pristine_git_object: 943e6ce9d2f3e9f08e52b802cecc84c547dde7a1
   docs/models/components/oracledescriptor.md:
     id: 772ffae1476f
     pristine_git_object: 55b760ce65bf93f0ce60549d91b8df804ea56e70
+  docs/models/components/orencoatrtu.md: {}
   docs/models/components/organization.md:
     id: 288ce68f18e3
     pristine_git_object: f40cb25625bc3d35c527fe48cf3a55d1d2efed22
   docs/models/components/othername.md:
     id: 956a0babd110
     pristine_git_object: 9907c5d9bd986d28ec8d6c0c17f100e9dd86c1f5
+  docs/models/components/otlpgrpc.md: {}
   docs/models/components/pantiltzoomcapabilities.md:
     id: 49a963ee8dba
     pristine_git_object: 2c2bc6a1402c99179c58e7a2d8289e6dd15e15d1
@@ -1078,12 +1151,16 @@ trackedFiles:
   docs/models/components/peer.md:
     id: 1f5f5d11adcf
     pristine_git_object: 85bca9e8b1bb3b5feaad586c74fa77bb74376fe2
+  docs/models/components/perforcep4d.md: {}
+  docs/models/components/perforcep4dinfo.md: {}
+  docs/models/components/perforcep4dprotocol.md: {}
   docs/models/components/pgbouncer.md:
     id: 0d26b1aefbf4
     pristine_git_object: 7ee74dcddbab7aedfa60802b97fd6d2ec89cbe30
   docs/models/components/pgbouncerstartupcapabilities.md:
     id: 078704e863ee
     pristine_git_object: de4ddc6fc1bb91bb7601cd88142d75f93b86b2ad
+  docs/models/components/pigeonhole.md: {}
   docs/models/components/pixelformat.md:
     id: e1aa3cab5592
     pristine_git_object: d91ec983240039d6da60b7ceb25cf86e251b2ef5
@@ -1165,6 +1242,8 @@ trackedFiles:
   docs/models/components/providerurgency.md:
     id: d4ec65b707e0
     pristine_git_object: 47fc19743e8a90de2a7b0c5d9e677b09cc92eff3
+  docs/models/components/proxmoxve.md: {}
+  docs/models/components/proxmoxverealm.md: {}
   docs/models/components/qcstatements.md:
     id: e6402fcaca32
     pristine_git_object: e6665ab9b972523bcfd8dddf730de0cabd8747f1
@@ -1183,6 +1262,8 @@ trackedFiles:
   docs/models/components/qcstatementsqctype.md:
     id: df86bc01bc22
     pristine_git_object: 03b30785b83fd4660901e41212bbd83a138ade4d
+  docs/models/components/qdrantgrpc.md: {}
+  docs/models/components/r1softbuagent.md: {}
   docs/models/components/rcode.md:
     id: b5ea7a03c604
     pristine_git_object: 686ac23b5debe4f82916fb925e2815b6715d01ea
@@ -1240,6 +1321,7 @@ trackedFiles:
   docs/models/components/redlionweb.md:
     id: 4d7cacfc1b75
     pristine_git_object: 9508c9abf6bc91b29105da4956d4c79783d36ab8
+  docs/models/components/redshift.md: {}
   docs/models/components/reference.md:
     id: 45c740366c04
     pristine_git_object: 42442200d84489a4810b858db66a75da8b90f2a4
@@ -1249,6 +1331,8 @@ trackedFiles:
   docs/models/components/rejecttype.md:
     id: a2aa4337d0d3
     pristine_git_object: 4c3b211571a9af4fc52f442454d3137ddb475c5a
+  docs/models/components/reolinkbaichuan.md: {}
+  docs/models/components/reolinkbaichuanalarmchannel.md: {}
   docs/models/components/replaycapabilities.md:
     id: 60753aa602ff
     pristine_git_object: 2c4aed254deced150f3f82d982af414919951b4f
@@ -1261,12 +1345,14 @@ trackedFiles:
   docs/models/components/reputation.md:
     id: 83b5470dee45
     pristine_git_object: 0a6fed0af4d7c3fd96ebb8e448ab44daa0e673a5
+  docs/models/components/reputationclassprobability.md: {}
   docs/models/components/reputationevidence.md:
     id: 2d7e295fc590
     pristine_git_object: 4b0c87b374da2c24b941f1c695aa37c84aad0085
   docs/models/components/reputationevidenceexternalsignal.md:
     id: 371f889ae1a4
     pristine_git_object: 318341fff574a621b8b17427d76a09451cf9b26e
+  docs/models/components/reputationevidencefeature.md: {}
   docs/models/components/reputationevidencefieldvalue.md:
     id: 064b81e9cbee
     pristine_git_object: 3abe63f4bdf9f7406bd8632561b8a5d381e05be0
@@ -1339,6 +1425,8 @@ trackedFiles:
   docs/models/components/rsapublickey.md:
     id: aa62636f3660
     pristine_git_object: 9ca118e2dfcc90bd3d462ad44c80c3e261675271
+  docs/models/components/rtmp.md: {}
+  docs/models/components/rtmpconnectstatus.md: {}
   docs/models/components/rtsp.md:
     id: c3975a91df08
     pristine_git_object: d7fedc5a42e6a27ae40d76161bf5fdf9c9912835
@@ -1476,6 +1564,7 @@ trackedFiles:
   docs/models/components/smtp.md:
     id: b275b134435e
     pristine_git_object: ab7ee7b55a9f58d5f7d583437f5ab167bcff1467
+  docs/models/components/smux.md: {}
   docs/models/components/snmp.md:
     id: 4c70b8b15843
     pristine_git_object: 47dd5046f4eeb77dcfcd96b2ed1af5e9d5dca2cd
@@ -1500,6 +1589,7 @@ trackedFiles:
   docs/models/components/spice.md:
     id: a43c2e1cc8da
     pristine_git_object: 0a73fdbc34abfec40fd9b68fa6aebe8c500be45e
+  docs/models/components/spotifyconnect.md: {}
   docs/models/components/ssdp.md:
     id: 30cc6bb9c233
     pristine_git_object: 88a42b4cf44188472f3cbf56740c4209d2b2aa57
@@ -1528,6 +1618,7 @@ trackedFiles:
   docs/models/components/steam.md:
     id: 41fff3851e46
     pristine_git_object: 82aff0faf3bae11067c5fa9e6787e27dd46c7a88
+  docs/models/components/stomp.md: {}
   docs/models/components/stun.md:
     id: b269fe234bba
     pristine_git_object: 02bdba89b6bf4f8f6b0cbaf18a49eda43ddb9857
@@ -1552,18 +1643,26 @@ trackedFiles:
   docs/models/components/subjectkeyinfo.md:
     id: 12d88190e76d
     pristine_git_object: 9ea8e52c45878d85b85756481ddc601a43d95e9a
+  docs/models/components/syncthingbep.md: {}
+  docs/models/components/synergy.md: {}
+  docs/models/components/synologydsm.md: {}
   docs/models/components/systemcapabilities.md:
     id: 6089283037f7
     pristine_git_object: eb970e9eec3c3641449ef553389ab249c1e3c60c
   docs/models/components/tacacsplus.md:
     id: 5890052ed514
     pristine_git_object: 4c2b342bb90957ce4a267f45cf6e4c21efa8135b
+  docs/models/components/tailscalederp.md: {}
+  docs/models/components/tarantool.md: {}
   docs/models/components/target.md:
     id: 6b01d6776a4e
     pristine_git_object: fb2e7e20fb63069b068e772c3ae96ee76c376137
+  docs/models/components/taurusstb.md: {}
+  docs/models/components/taurusstbgroup.md: {}
   docs/models/components/teamviewer.md:
     id: 8250a4e41a80
     pristine_git_object: 9ab464ac44f14d8a916fa80d93c2c364734577cd
+  docs/models/components/telexpertlxp.md: {}
   docs/models/components/telnet.md:
     id: b0ea942ce0da
     pristine_git_object: 82561b1a42282c0215bafccc6eec82977321757f
@@ -1585,6 +1684,7 @@ trackedFiles:
   docs/models/components/threatsource.md:
     id: 7525d4c44221
     pristine_git_object: df7c1a1e266d12bbb70afb6e287ddc79752d66be
+  docs/models/components/thrulay.md: {}
   docs/models/components/tibia.md:
     id: 07ba0a345150
     pristine_git_object: 62bf3c924bec2fed384069ee9c22371c768b8abc
@@ -1606,6 +1706,8 @@ trackedFiles:
   docs/models/components/tplinkkasa.md:
     id: 61b8363b734e
     pristine_git_object: 408d633c61b1a0eb3cf8f5b4412a85a6c1ce79b0
+  docs/models/components/tvtcontrol.md: {}
+  docs/models/components/twampcontrol.md: {}
   docs/models/components/unitronicspcom.md:
     id: d524cab66c3c
     pristine_git_object: a457768bdd13147ff6fcde68243e02420f7abc90
@@ -1630,6 +1732,7 @@ trackedFiles:
   docs/models/components/usernotice.md:
     id: 377f3a848fac
     pristine_git_object: 5f4db7d0a641d3ead6536a54bed05eb6ce90e780
+  docs/models/components/utilinetlpp.md: {}
   docs/models/components/validation.md:
     id: 1a189c2b9472
     pristine_git_object: 64b67935fdc2afbe9c9aaac5db7c2f0c5b698d65
@@ -1642,6 +1745,8 @@ trackedFiles:
   docs/models/components/valuedensity.md:
     id: 3d04cce0c7b4
     pristine_git_object: 29a6b2a15ed45af58781ae30701a847c5fc68559
+  docs/models/components/vantageinfusion.md: {}
+  docs/models/components/vault.md: {}
   docs/models/components/ventrilo.md:
     id: 1dc1426e8138
     pristine_git_object: 864edaecd4321b34dde3c8bab3da06c1689e87ab
@@ -1657,6 +1762,8 @@ trackedFiles:
   docs/models/components/versionselected.md:
     id: b4308ce76a7c
     pristine_git_object: 9f326ccb8e0045bc0f7799487df2c1ded39b6ae7
+  docs/models/components/visionhitechipcam.md: {}
+  docs/models/components/visionhitechipcamseiuserdata.md: {}
   docs/models/components/vnc.md:
     id: aa8c3bbcec72
     pristine_git_object: c0f862429b49ae304f0afa80f231ff8a7a7d3913
@@ -1690,12 +1797,15 @@ trackedFiles:
   docs/models/components/whois.md:
     id: e82f6059fa5c
     pristine_git_object: df6d74809085823982627a6fdf4d1568e4a53b96
+  docs/models/components/wincecerdisp.md: {}
   docs/models/components/winrm.md:
     id: 4b84b068a80f
     pristine_git_object: f6eeb1cb6631739fc43271e4abe1e070e6fd761a
+  docs/models/components/wordpress.md: {}
   docs/models/components/worker.md:
     id: dc0ed08fd9e1
     pristine_git_object: 41b4fd358ad1d09faaa2c2c7cc73d9be09755258
+  docs/models/components/wowrealmd.md: {}
   docs/models/components/wsdiscovery.md:
     id: 053e1e96f9ed
     pristine_git_object: 4b82ae2bbf6672064d6b27ad4acd64627c43bdcc
@@ -1928,6 +2038,10 @@ trackedFiles:
   models/components/anyconnect.go:
     id: f47358c7e10e
     pristine_git_object: 32a1826597a4a6a2911aa0f08000b36cf123da74
+  models/components/argocd.go: {}
+  models/components/argocdanonymousexposure.go: {}
+  models/components/argocdsettings.go: {}
+  models/components/argocdsettingsoidcconfig.go: {}
   models/components/assetgraph.go:
     id: 2762f26de46b
     pristine_git_object: 40ba5e47c37e51d517c3f132948d159f95c9c34c
@@ -1958,6 +2072,7 @@ trackedFiles:
   models/components/basicconstraints.go:
     id: c022f970e637
     pristine_git_object: 99ff4bb7708176181b9de3e4041159596d6124b4
+  models/components/bluemaxnuttcp.go: {}
   models/components/cabforganizationid.go:
     id: a7e712e1e87c
     pristine_git_object: 3e328f9fc605b50f9a5eea9f2295fbcaa7d9c22f
@@ -2018,9 +2133,17 @@ trackedFiles:
   models/components/ciscoipslameasureresponse.go:
     id: 99dae66f6e92
     pristine_git_object: 946ca24bc405e8fef95ef964212a49245a6011c2
+  models/components/ciscosdwanvdaemon.go: {}
+  models/components/clamav.go: {}
+  models/components/clickhousehttp.go: {}
+  models/components/clickhousehttperror.go: {}
+  models/components/clickhousenative.go: {}
+  models/components/clickhousenativeerror.go: {}
   models/components/cmore.go:
     id: 6daec079c07a
     pristine_git_object: ca0166019a73fa1a69d0cefeb218abb7518bdaf1
+  models/components/cnordsecuritycenter.go: {}
+  models/components/cnordsecuritycenterevent.go: {}
   models/components/coap.go:
     id: 476211a03974
     pristine_git_object: 1c5339517beb5c8dec4ecd7e1f3731d4973b6c13
@@ -2036,6 +2159,7 @@ trackedFiles:
   models/components/cobaltstrikepostex.go:
     id: 9adb9c0c13a9
     pristine_git_object: b248e561dad5c27ce35874ff57e22ef018056984
+  models/components/comeliticona.go: {}
   models/components/connection.go:
     id: ec3cda6288e4
     pristine_git_object: 240df3fab17d2b245878ddb9d7dcf0ffbf415134
@@ -2045,6 +2169,7 @@ trackedFiles:
   models/components/coordinates.go:
     id: 82ab54a9455a
     pristine_git_object: 159f20cdd79528cc379cd4d11623764aed961624
+  models/components/cortexxdrp2p.go: {}
   models/components/cpe.go:
     id: 5a3290839e62
     pristine_git_object: 06cdd1563dd5be08623c20cafc20da20c6e5ee81
@@ -2117,6 +2242,7 @@ trackedFiles:
   models/components/dcerpcendpoint.go:
     id: 72287b7a4d6d
     pristine_git_object: f09cf99559bc481d742b3a929688a3f22b933b71
+  models/components/denonheos.go: {}
   models/components/desktopinfo.go:
     id: fcf6fd32421c
     pristine_git_object: 90f4aa47d6b3fb90349b5736c2fa067d2f46068b
@@ -2138,12 +2264,17 @@ trackedFiles:
   models/components/dhcpdiscoverresponseparams.go:
     id: 47e5f62e2a3b
     pristine_git_object: 649a4383ac2bb9b0b12a38d648b6d22ef7518a37
+  models/components/dicom.go: {}
+  models/components/dicomaabort.go: {}
+  models/components/dicomassociateac.go: {}
+  models/components/dicomassociaterj.go: {}
   models/components/discoverypath.go:
     id: 352b5f7d4e17
     pristine_git_object: a0d67a86c5620310bb050dbbe99a940d424bc477
   models/components/distinguishedname.go:
     id: 688f9a03eb52
     pristine_git_object: fe98a93c62af583b086ce90570b4fadbf6c74b1b
+  models/components/dlt.go: {}
   models/components/dnp3.go:
     id: cd55f3a2783d
     pristine_git_object: ec931083f39d84337002694380a2bd9776319331
@@ -2159,6 +2290,7 @@ trackedFiles:
   models/components/domainresponse.go:
     id: f429ad466363
     pristine_git_object: 2d85e3432b8dc119b6c8978aab484baf10ba8d6e
+  models/components/dotnetnegotiatestream.go: {}
   models/components/dsacryptographickey.go:
     id: 9bf7dbc634fe
     pristine_git_object: f56a811b1444398853f80401468e442d80b2c261
@@ -2168,6 +2300,7 @@ trackedFiles:
   models/components/dtls.go:
     id: 9518210adf10
     pristine_git_object: 743c137fb0585195bb26fa0ce64f11c34ed15cbb
+  models/components/dubbo.go: {}
   models/components/dvrip.go:
     id: 21fb1437a377
     pristine_git_object: 61ce2ba956c4fae42fbe66cc1062dbbbc68fe711
@@ -2258,6 +2391,7 @@ trackedFiles:
   models/components/elasticsearchsysteminfover.go:
     id: 88c86f9c061b
     pristine_git_object: 78634b5752d04794c2223f0d2e28ff7dd8ad9505
+  models/components/elasticsearchtransport.go: {}
   models/components/elffile.go:
     id: 7a0073fba057
     pristine_git_object: 8b06d3d2bf849bc8cd049ddb79f05c2f533be8c1
@@ -2327,6 +2461,7 @@ trackedFiles:
   models/components/extractedendpointdatacopyright.go:
     id: bd48981d976d
     pristine_git_object: 64a7e0c13abf00d94d3f5f9d554430676b9cc013
+  models/components/fins.go: {}
   models/components/flashsocketpolicy.go:
     id: e909f1dbcbad
     pristine_git_object: 4bc3c92ac80986bfdd2fc7385332a5e403a60e8b
@@ -2339,6 +2474,7 @@ trackedFiles:
   models/components/fortigate.go:
     id: 4b617d1baf91
     pristine_git_object: 92ce8f9b316df512357c5714f78ba0787c7b1fb6
+  models/components/fourdserver.go: {}
   models/components/fox.go:
     id: 2e8d570026d2
     pristine_git_object: f3d502a3710cc328941c969871a648be6bcb0af1
@@ -2360,6 +2496,18 @@ trackedFiles:
   models/components/generalsubtreeip.go:
     id: ae54b2b3cc4a
     pristine_git_object: eadf6fdec864649becd8e9246195c03f4887d1de
+  models/components/geovisionaudio.go: {}
+  models/components/giop.go: {}
+  models/components/giopiiopprofile.go: {}
+  models/components/giopior.go: {}
+  models/components/gioptaggedcomponent.go: {}
+  models/components/gluster.go: {}
+  models/components/glusterbrick.go: {}
+  models/components/glusteroption.go: {}
+  models/components/glusterpeer.go: {}
+  models/components/glustervolume.go: {}
+  models/components/gopher.go: {}
+  models/components/gopheritem.go: {}
   models/components/graphexecution.go:
     id: 3ea221ac72d2
     pristine_git_object: 5b2c9960ba1a7b02a3ec28441be1fa44bab25b40
@@ -2372,6 +2520,7 @@ trackedFiles:
   models/components/greynoisetag.go:
     id: 7c20a7f1f611
     pristine_git_object: f89fcc4eee35366ab9177ff1312313193a4f8aaf
+  models/components/grilconsole.go: {}
   models/components/hajime.go:
     id: e6b5ac299836
     pristine_git_object: 45e5df93d3ebf8183bb702959c6912d2d57d5cc3
@@ -2387,6 +2536,7 @@ trackedFiles:
   models/components/hikvisionplatformlibrary.go:
     id: e17c7f788942
     pristine_git_object: 7c9e58efa6d9da6eea108a82a93eb77463e9ac3e
+  models/components/hoosathtndgrpc.go: {}
   models/components/host.go:
     id: 09eff80498b1
     pristine_git_object: aa7661a36b596cdfc0be0218a3d55b08c2943a95
@@ -2402,6 +2552,7 @@ trackedFiles:
   models/components/http.go:
     id: ed9f806cce99
     pristine_git_object: e348502b73c73cd94863ab28c5360e8398ba426f
+  models/components/httpcopyright.go: {}
   models/components/httpfavicon.go:
     id: cbf545b2270c
     pristine_git_object: dd5436794ad69cc69385aea1a40e78c491d31c5a
@@ -2411,6 +2562,7 @@ trackedFiles:
   models/components/httpredirectchainlink.go:
     id: 615faa3eaccc
     pristine_git_object: 660dce8309933a10b6d80bd506bfd17511f1868e
+  models/components/httpredirectchainlinkhttpstatus.go: {}
   models/components/httprepeatedheaders.go:
     id: 45f7c969c42b
     pristine_git_object: 4453105870432584f7817fe435fcb311f351c357
@@ -2423,6 +2575,9 @@ trackedFiles:
   models/components/icapoptionsresponse.go:
     id: a0012fe88d02
     pristine_git_object: dd156745eacc690efbbbc35eec47fdd9ba8a1e72
+  models/components/iec608705104.go: {}
+  models/components/iec608705104apci.go: {}
+  models/components/iec608705104asdu.go: {}
   models/components/ike.go:
     id: f9c0274fbd77
     pristine_git_object: e0aa5bf36ae7153bf46a5d6175c11a77be136995
@@ -2438,9 +2593,11 @@ trackedFiles:
   models/components/imap.go:
     id: 853f31f66ba4
     pristine_git_object: 0ff0ffc4aba6c44f26699f5cafc634a75270f2e7
+  models/components/influxdb.go: {}
   models/components/iota.go:
     id: ac429fba0606
     pristine_git_object: 5d383aeac7b162656c2d2b379338bfb2d572d4ea
+  models/components/iperf3.go: {}
   models/components/ipmi.go:
     id: 7a82e102a762
     pristine_git_object: 3761ecb211f421c656b00ce07a6ca3f20ab74d43
@@ -2492,6 +2649,8 @@ trackedFiles:
   models/components/ippattribute.go:
     id: 89d9d5792ffc
     pristine_git_object: 8c145e050c8cbff99a408bd75f966ec812cad2be
+  models/components/iscdhcpomapi.go: {}
+  models/components/iscdhcpomapireplyheader.go: {}
   models/components/iscsi.go:
     id: 71e92d271b2e
     pristine_git_object: 488564bea55591a17044ae1a93721f204f1f9aab
@@ -2504,6 +2663,8 @@ trackedFiles:
   models/components/jarmscan.go:
     id: 4a670c074ff8
     pristine_git_object: 3fb01e72558c9cff8de0876a791eb2450352715a
+  models/components/javarmi.go: {}
+  models/components/javarmiunicastref.go: {}
   models/components/jenkins.go:
     id: 2561da52e7f0
     pristine_git_object: d25ad62216d95cbbf711e21c14db1d7c4db03c68
@@ -2516,15 +2677,21 @@ trackedFiles:
   models/components/jenkinslabel.go:
     id: 6ca50a53ae9b
     pristine_git_object: a599e5112d1047c534da0a9109566d7017d80868
+  models/components/jupyter.go: {}
+  models/components/kcodesnetusb.go: {}
   models/components/kev.go:
     id: 0c695d2f55d5
     pristine_git_object: 6122cb77e6cad0388bd6468d72518d9cd4eb3aec
   models/components/keyalgorithm.go:
     id: 60e3aa4d9dd4
     pristine_git_object: 8f27699c44913e9047138d7b5b78222f6dfbe193
+  models/components/keycloak.go: {}
   models/components/keyusage.go:
     id: b6569d1012f6
     pristine_git_object: 5af80a26c0f8bd48fb2e6d1eb219399a705f4544
+  models/components/knxip.go: {}
+  models/components/knxipdeviceinfo.go: {}
+  models/components/knxipservicefamily.go: {}
   models/components/krpc.go:
     id: 05b9dd71295d
     pristine_git_object: 601d43416986bca9dc0f6072acb5101302fd1dcd
@@ -2579,6 +2746,7 @@ trackedFiles:
   models/components/ldapattribute.go:
     id: fe7418520658
     pristine_git_object: f0656397fca28d8272c2c89c8568abcbca901811
+  models/components/libp2p.go: {}
   models/components/listassetgraphsoutputbody.go:
     id: a997b5da4fc0
     pristine_git_object: 5fbe161cf60fbc6c5c6a2c027ef18c423c2e5dc7
@@ -2604,6 +2772,9 @@ trackedFiles:
   models/components/lpdmessage.go:
     id: 5ad38bc667a6
     pristine_git_object: be30d8fe813cd5474555395f089402fc2b8b689d
+  models/components/managesieve.go: {}
+  models/components/manticoresphinxapi.go: {}
+  models/components/manticoresphinxapistatusentry.go: {}
   models/components/mavlink.go:
     id: 624787228d2d
     pristine_git_object: 3a2e3e467aa8a70219d074049ef0ef940d43029e
@@ -2692,6 +2863,9 @@ trackedFiles:
   models/components/mongodbismaster.go:
     id: 8aef63f167cf
     pristine_git_object: 0e77ffd7603eb6af5c8c2b580ee47475c74e8063
+  models/components/mplsldp.go: {}
+  models/components/mplsldpheader.go: {}
+  models/components/mplsldpnotification.go: {}
   models/components/mqtt.go:
     id: 81f09264c46c
     pristine_git_object: d649e6c77d253594ccbf7d845b415cb431fdb2bf
@@ -2725,6 +2899,7 @@ trackedFiles:
   models/components/mysql.go:
     id: 852b0cd3602e
     pristine_git_object: f2cf24e483bad074ccbeb531ac8fa25abf9b7cfd
+  models/components/mysqlx.go: {}
   models/components/nameconstraints.go:
     id: 658ef816998d
     pristine_git_object: 14b5b831aa099f4c7b553bf4053a73e0583c82c0
@@ -2734,6 +2909,7 @@ trackedFiles:
   models/components/nbd.go:
     id: 283a4583aa5c
     pristine_git_object: f4656a3490499a2f7bdc2393c346b33d841fb95c
+  models/components/netflixnrdp.go: {}
   models/components/network.go:
     id: 0826a3f89de7
     pristine_git_object: 4b9744afadfe2cd1cf900e217679489257120372
@@ -2755,6 +2931,7 @@ trackedFiles:
   models/components/nfsmountd.go:
     id: 75be0e68b3bb
     pristine_git_object: 5e8a8c0692ff449e5269f601af85c034a3c211ec
+  models/components/nginxproxymanager.go: {}
   models/components/nmea.go:
     id: c2e01dc08c2b
     pristine_git_object: 635bd0c3b4219bf02619dbbdd22c7fc703c76127
@@ -2773,6 +2950,7 @@ trackedFiles:
   models/components/noticereference.go:
     id: e4505f38e983
     pristine_git_object: 162f58636cc707412458e10b4e37a83cf73f83ef
+  models/components/nrpe.go: {}
   models/components/ntlminfo.go:
     id: 4add0a5bc2de
     pristine_git_object: 77fba3675d80e34289b3b0a8f9b58ef2cfcf2b74
@@ -2827,24 +3005,29 @@ trackedFiles:
   models/components/opendirectoryfile.go:
     id: 98aa771f3a65
     pristine_git_object: dd293dcb2983666ea13acc0c8508b6b3306c4505
+  models/components/openflow.go: {}
+  models/components/openflowhelloelement.go: {}
   models/components/openvpn.go:
     id: d69fd61bca39
     pristine_git_object: e30a25024249576314225be37942a2faa7bf1232
   models/components/openvpnmgmt.go:
     id: ffff68f653cf
     pristine_git_object: f19d6797d43e3cb91d850ef8640342fb3ec5d2ef
+  models/components/opwfsc3000.go: {}
   models/components/oracle.go:
     id: 5cb64c0f9869
     pristine_git_object: 56e3fd1282ec54df17da909edb472b7284ad0d92
   models/components/oracledescriptor.go:
     id: 10eb3c44847f
     pristine_git_object: aed4708271fe22c0c93429ee27f3d60b8908b902
+  models/components/orencoatrtu.go: {}
   models/components/organization.go:
     id: 0a5779f28941
     pristine_git_object: ddd0a270591e171e2403116e9c31e9d54c28d980
   models/components/othername.go:
     id: dc78da5f8cb1
     pristine_git_object: 61bcda1118684d5f92bf58164a581465eb21c468
+  models/components/otlpgrpc.go: {}
   models/components/pantiltzoomcapabilities.go:
     id: ca6f3e729332
     pristine_git_object: f65bbe80803b4458ef29d4e64e0af783e033e031
@@ -2863,12 +3046,16 @@ trackedFiles:
   models/components/peer.go:
     id: 726974cdf21a
     pristine_git_object: 23b2d467fba12158cf0d297aa82bd916b54d5671
+  models/components/perforcep4d.go: {}
+  models/components/perforcep4dinfo.go: {}
+  models/components/perforcep4dprotocol.go: {}
   models/components/pgbouncer.go:
     id: 0989ded49b44
     pristine_git_object: 2f794f98c18d4fc311beacbbbaa1544fa3a1e4c5
   models/components/pgbouncerstartupcapabilities.go:
     id: f38f7cdd2945
     pristine_git_object: ef2592288cd2406a04a49279212fca73bbddeffe
+  models/components/pigeonhole.go: {}
   models/components/pixelformat.go:
     id: fabb74f07ecf
     pristine_git_object: 0eed77ac2476ac46d83c904d57477307e5cfc546
@@ -2947,6 +3134,8 @@ trackedFiles:
   models/components/prometheustarget.go:
     id: fe230241bf78
     pristine_git_object: 87d11560f3326aace117ec8096bba97faeacd0dd
+  models/components/proxmoxve.go: {}
+  models/components/proxmoxverealm.go: {}
   models/components/qcstatements.go:
     id: 073649e78d53
     pristine_git_object: 63221cb2d231e3659151c78337ac8e62334220de
@@ -2965,6 +3154,8 @@ trackedFiles:
   models/components/qcstatementsqctype.go:
     id: 7dda6e8d6f07
     pristine_git_object: ee1d50929fe916c4e5a37160c7d579c0a8964125
+  models/components/qdrantgrpc.go: {}
+  models/components/r1softbuagent.go: {}
   models/components/rdate.go:
     id: 9d19be5753e8
     pristine_git_object: 5cd8b7306819e7d74b761588323e49490dd38eae
@@ -3013,12 +3204,15 @@ trackedFiles:
   models/components/redlionweb.go:
     id: 0f7e772d0cc2
     pristine_git_object: 3e4ff222d2c301e834507f86dc7ddb2784b9bfcd
+  models/components/redshift.go: {}
   models/components/reference.go:
     id: 566c7f0d77ff
     pristine_git_object: 786eb8907c29f75ca1dfaf19adef3dc6a14274d8
   models/components/reject.go:
     id: 2fd264040968
     pristine_git_object: 55bdb10774db678ea453dba1210e003e2897f70b
+  models/components/reolinkbaichuan.go: {}
+  models/components/reolinkbaichuanalarmchannel.go: {}
   models/components/replaycapabilities.go:
     id: b1c300b5c739
     pristine_git_object: 30ef20f0de19ee63be10d69584ca823432fd16c9
@@ -3028,12 +3222,14 @@ trackedFiles:
   models/components/reputation.go:
     id: 40ed87e12617
     pristine_git_object: 14cd9ad3095d5b361b91c894e786a3bf99e4a286
+  models/components/reputationclassprobability.go: {}
   models/components/reputationevidence.go:
     id: adebc371137b
     pristine_git_object: 5f072906cf8522700085966efbd25c05b3676d33
   models/components/reputationevidenceexternalsignal.go:
     id: 7d5b93937f86
     pristine_git_object: 3407725c919284f5f8a8f27dcc35b2736f0337d7
+  models/components/reputationevidencefeature.go: {}
   models/components/reputationevidencefieldvalue.go:
     id: e68d6a77fd16
     pristine_git_object: 3924e8078e6b808263b3d8640c70e60556355f50
@@ -3094,6 +3290,8 @@ trackedFiles:
   models/components/rsapublickey.go:
     id: 83fd53dfcb95
     pristine_git_object: 6b9226a1d48069e6f451627d06d99623664c5e81
+  models/components/rtmp.go: {}
+  models/components/rtmpconnectstatus.go: {}
   models/components/rtsp.go:
     id: 8c4175293fe8
     pristine_git_object: f5ac00b425792e763b8ed2961ebc4f17341571eb
@@ -3216,6 +3414,7 @@ trackedFiles:
   models/components/smtp.go:
     id: bf53517dc23d
     pristine_git_object: c07534e66ae0f407aa0616bcab28edfc042e0f1b
+  models/components/smux.go: {}
   models/components/snmp.go:
     id: 770b0e859e96
     pristine_git_object: cfa00fb5d68b8f89da84e4fef25e22b565fb4965
@@ -3240,6 +3439,7 @@ trackedFiles:
   models/components/spice.go:
     id: 585bf169534b
     pristine_git_object: 43d8cda82f22eb6da8bdd0015d29aa9c5da585fc
+  models/components/spotifyconnect.go: {}
   models/components/ssdp.go:
     id: f17ed5728594
     pristine_git_object: ffae10e600d6ddf6f37ff5baa93b7dcc8fa72231
@@ -3267,6 +3467,7 @@ trackedFiles:
   models/components/steam.go:
     id: a196bedcf3e7
     pristine_git_object: 0d6023f0ea2bad72f9b5ac18e63176bc28cc7432
+  models/components/stomp.go: {}
   models/components/stun.go:
     id: 76a584ea3460
     pristine_git_object: 7436a55fe3c1e1f800e7f827d19ace9aaadb2660
@@ -3291,18 +3492,26 @@ trackedFiles:
   models/components/subjectkeyinfo.go:
     id: 77c431613dc8
     pristine_git_object: 2694e8734d7bd75677eceb15d99e6e93c322bf1b
+  models/components/syncthingbep.go: {}
+  models/components/synergy.go: {}
+  models/components/synologydsm.go: {}
   models/components/systemcapabilities.go:
     id: 7bbc7953817d
     pristine_git_object: 5f2be8b7f49794032ad4eede6b1eb297d6956f15
   models/components/tacacsplus.go:
     id: 12aada241f21
     pristine_git_object: 1a0089906422bad0e86ea9538688cb3a5b9d3d16
+  models/components/tailscalederp.go: {}
+  models/components/tarantool.go: {}
   models/components/target.go:
     id: 02e3bdeac4bb
     pristine_git_object: 996769a32458b55be265058dad1f77274b1be6d4
+  models/components/taurusstb.go: {}
+  models/components/taurusstbgroup.go: {}
   models/components/teamviewer.go:
     id: "667702573873"
     pristine_git_object: 6f6c14d0a8d2f5bdd25167465d96f094c75299bf
+  models/components/telexpertlxp.go: {}
   models/components/telnet.go:
     id: a5af65fd920e
     pristine_git_object: 57f744b2bd71fe9606725b657fe4cfb4ffe53af1
@@ -3321,6 +3530,7 @@ trackedFiles:
   models/components/threatmalware.go:
     id: 58d124fe5ac5
     pristine_git_object: 427f4315d79676aadac1535972ec71a011d00ebf
+  models/components/thrulay.go: {}
   models/components/tibia.go:
     id: 1a5e0df970aa
     pristine_git_object: eacda18eb2a2a44b9a06cf4a0464ffc6a8f84dd2
@@ -3339,6 +3549,8 @@ trackedFiles:
   models/components/tplinkkasa.go:
     id: dba18f2fe357
     pristine_git_object: 713a256f4fcbd5197b6e0c2625d54e93600cf63e
+  models/components/tvtcontrol.go: {}
+  models/components/twampcontrol.go: {}
   models/components/unitronicspcom.go:
     id: 28df0779346d
     pristine_git_object: 02ee0f950a3dc992ff2b42b3859a18755070612d
@@ -3363,12 +3575,15 @@ trackedFiles:
   models/components/usernotice.go:
     id: ea3e6eca459f
     pristine_git_object: 928cc7e3bd5881c58b98b3977e04488b2f0c1bb8
+  models/components/utilinetlpp.go: {}
   models/components/validation.go:
     id: e44527c89c88
     pristine_git_object: c818e0b294beb5f3780062192d8ccce1be87506a
   models/components/validityperiod.go:
     id: 2a3fafdc3bed
     pristine_git_object: 7023bedefaa02fb5f6a325062601a405b668b1b0
+  models/components/vantageinfusion.go: {}
+  models/components/vault.go: {}
   models/components/ventrilo.go:
     id: 3b830966ce70
     pristine_git_object: 08a2e0c09045099d257955cd6e254197d4a96d6e
@@ -3378,6 +3593,8 @@ trackedFiles:
   models/components/ventrilomessage.go:
     id: a1578bb5277a
     pristine_git_object: 69b95ef7a8b0b225df2b914618bcc3406d5b2854
+  models/components/visionhitechipcam.go: {}
+  models/components/visionhitechipcamseiuserdata.go: {}
   models/components/vnc.go:
     id: c911f81da8b1
     pristine_git_object: 9af6c1cbc297cc5b09c520da697cda53f467c6e6
@@ -3399,12 +3616,15 @@ trackedFiles:
   models/components/whois.go:
     id: 2da7f84c07c1
     pristine_git_object: 1ede49b3744f6b4ac0c471f7e3ddf8667cd951cf
+  models/components/wincecerdisp.go: {}
   models/components/winrm.go:
     id: ec22ab645ca0
     pristine_git_object: 4d370f5919a6a2c9e8f4e6266bbd6903cbe07399
+  models/components/wordpress.go: {}
   models/components/worker.go:
     id: 107aeb3828da
     pristine_git_object: 870b34a75312068b1892b97f74993fcfd1b06674
+  models/components/wowrealmd.go: {}
   models/components/wsdiscovery.go:
     id: d48d50043a0f
     pristine_git_object: 177e4c6800efe183a9b71f63f38ebb269b025a0b

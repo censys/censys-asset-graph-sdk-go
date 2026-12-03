@@ -16,6 +16,16 @@ func (e RootStoreType) ToPointer() *RootStoreType {
 	return &e
 }
 
+// RootStoreTypeValues returns every known RootStoreType value in schema order.
+func RootStoreTypeValues() []RootStoreType {
+	return []RootStoreType{
+		RootStoreTypeUnknown,
+		RootStoreTypeRoot,
+		RootStoreTypeIntermediate,
+		RootStoreTypeLeaf,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *RootStoreType) IsExact() bool {
 	if e != nil {
