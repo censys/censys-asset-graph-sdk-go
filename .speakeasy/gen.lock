@@ -1,12 +1,12 @@
 lockVersion: 2.0.0
 id: 65b8b64d-c37c-438a-8018-9afec4763321
 management:
-  docChecksum: 2dd3ee1ad32cd73eee8682327288150c
-  docVersion: 1.0.18
+  docChecksum: d0b5226951e986b143f46b38ae59317b
+  docVersion: 1.0.19
   speakeasyVersion: 1.813.4
   generationVersion: 2.969.7
-  releaseVersion: 0.4.1
-  configChecksum: 13e881a3827865d025524e2f134fae85
+  releaseVersion: 0.4.2
+  configChecksum: 3d2f9071e078218bf2498f4f0efbb821
   repoURL: https://github.com/censys/censys-asset-graph-sdk-go.git
   installationURL: https://github.com/censys/censys-asset-graph-sdk-go
 persistentEdits:
@@ -1359,6 +1359,7 @@ trackedFiles:
   docs/models/components/reputationevidencethreat.md:
     id: 919f498b3e78
     pristine_git_object: 244914af1d32bdb0591e9a4f18a8bff5ca048a0e
+  docs/models/components/result.md: {}
   docs/models/components/rifatron.md:
     id: 1963e8e7fc7a
     pristine_git_object: d2cc7bd300bfbb4bfa7144b0d88c1406b49425cd
@@ -1697,6 +1698,7 @@ trackedFiles:
   docs/models/components/tlschain.md:
     id: c35ac2dac15d
     pristine_git_object: 1ea6edb35faef41449f3626745006c3bb5887a0e
+  docs/models/components/tlsgroupprobe.md: {}
   docs/models/components/tlsversiondata.md:
     id: 343b20667dd4
     pristine_git_object: 134bb5c2aa81e577c6cb51d9f39d30f223a07d27
@@ -3540,6 +3542,7 @@ trackedFiles:
   models/components/tlschain.go:
     id: 66c1457329a3
     pristine_git_object: e73a4088fe9046feaebb94fc2ec31dd3c257bf4c
+  models/components/tlsgroupprobe.go: {}
   models/components/tlsversiondata.go:
     id: 605c742f517a
     pristine_git_object: 92524191e9fbcae5e5343a27fcae7aaa06e9f15d
