@@ -1,12 +1,12 @@
 lockVersion: 2.0.0
 id: 65b8b64d-c37c-438a-8018-9afec4763321
 management:
-  docChecksum: d0b5226951e986b143f46b38ae59317b
-  docVersion: 1.0.19
+  docChecksum: 728f484e96180c9658c1476acc110615
+  docVersion: 1.0.20
   speakeasyVersion: 1.813.4
   generationVersion: 2.969.7
-  releaseVersion: 0.4.2
-  configChecksum: 3d2f9071e078218bf2498f4f0efbb821
+  releaseVersion: 0.4.3
+  configChecksum: 2bf11a9af1977a9d241fede2a234e1af
   repoURL: https://github.com/censys/censys-asset-graph-sdk-go.git
   installationURL: https://github.com/censys/censys-asset-graph-sdk-go
 persistentEdits:
@@ -674,6 +674,9 @@ trackedFiles:
   docs/models/components/ike.md:
     id: 18c802654f36
     pristine_git_object: 514b9ba1757c93bffac038f7971016abd7131045
+  docs/models/components/ikegroupprobe.md: {}
+  docs/models/components/ikegroupproberesult.md: {}
+  docs/models/components/ikeselection.md: {}
   docs/models/components/ikev1.md:
     id: 5361005135f7
     pristine_git_object: ac006998c894fe7e260791b6d9df7909831bc6e6
@@ -788,6 +791,7 @@ trackedFiles:
   docs/models/components/keyusage.md:
     id: 51e31d4d2eef
     pristine_git_object: fbc7244e885a42a298993b80fb9fad63071e9769
+  docs/models/components/kind.md: {}
   docs/models/components/knxip.md: {}
   docs/models/components/knxipdeviceinfo.md: {}
   docs/models/components/knxipservicefamily.md: {}
@@ -1359,7 +1363,6 @@ trackedFiles:
   docs/models/components/reputationevidencethreat.md:
     id: 919f498b3e78
     pristine_git_object: 244914af1d32bdb0591e9a4f18a8bff5ca048a0e
-  docs/models/components/result.md: {}
   docs/models/components/rifatron.md:
     id: 1963e8e7fc7a
     pristine_git_object: d2cc7bd300bfbb4bfa7144b0d88c1406b49425cd
@@ -1699,6 +1702,7 @@ trackedFiles:
     id: c35ac2dac15d
     pristine_git_object: 1ea6edb35faef41449f3626745006c3bb5887a0e
   docs/models/components/tlsgroupprobe.md: {}
+  docs/models/components/tlsgroupproberesult.md: {}
   docs/models/components/tlsversiondata.md:
     id: 343b20667dd4
     pristine_git_object: 134bb5c2aa81e577c6cb51d9f39d30f223a07d27
@@ -2583,6 +2587,8 @@ trackedFiles:
   models/components/ike.go:
     id: f9c0274fbd77
     pristine_git_object: e0aa5bf36ae7153bf46a5d6175c11a77be136995
+  models/components/ikegroupprobe.go: {}
+  models/components/ikeselection.go: {}
   models/components/ikev1.go:
     id: 5f576ebd8c66
     pristine_git_object: 9e02ceb6306261d07289422f9abbb7feb2b941c2

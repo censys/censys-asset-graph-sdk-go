@@ -2,7 +2,7 @@
 
 package censysassetgraphsdkgo
 
-// Generated from OpenAPI doc version 1.0.19 and generator version 2.969.7
+// Generated from OpenAPI doc version 1.0.20 and generator version 2.969.7
 
 import (
 	"context"
@@ -176,12 +176,12 @@ func WithTimeout(timeout time.Duration) SDKOption {
 // New creates a new instance of the SDK with the provided options
 func New(opts ...SDKOption) *SDK {
 	sdk := &SDK{
-		SDKVersion: "0.4.2",
+		SDKVersion: "0.4.3",
 		sdkConfiguration: config.SDKConfiguration{
-			UserAgent:         "speakeasy-sdk/go 0.4.2 2.969.7 1.0.19 github.com/censys/censys-asset-graph-sdk-go",
-			SDKVersion:        "0.4.2",
+			UserAgent:         "speakeasy-sdk/go 0.4.3 2.969.7 1.0.20 github.com/censys/censys-asset-graph-sdk-go",
+			SDKVersion:        "0.4.3",
 			GenVersion:        "2.969.7",
-			OpenAPIDocVersion: "1.0.19",
+			OpenAPIDocVersion: "1.0.20",
 			Globals:           globals.Globals{},
 			ServerList:        ServerList,
 		},
