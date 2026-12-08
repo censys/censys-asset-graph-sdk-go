@@ -109,3 +109,13 @@ Based on:
 - [go v0.4.2] .
 ### Releases
 - [Go v0.4.2] https://github.com/censys/censys-asset-graph-sdk-go/releases/tag/v0.4.2 - .
+
+## 2026-12-08 15:00:44
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.813.4 (2.969.7) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [go v0.4.3] .
+### Releases
+- [Go v0.4.3] https://github.com/censys/censys-asset-graph-sdk-go/releases/tag/v0.4.3 - .
